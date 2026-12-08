@@ -1,0 +1,17 @@
+{
+  "version": "1.0.1",
+  "name": "Regex Nested Folders",
+  "identifier": "regex_nested_folders",
+  "author": "Mousey",
+  "github": "https://github.com/lumiverse-extensions/regex-nested-folders",
+  "homepage": "https://github.com/lumiverse-extensions/regex-nested-folders",
+  "description": "Adds toggleable nested folder hierarchies, configurable path delimiters, tree guide lines, virtual parent folders, and subtree batch actions to the Regex Scripts tab.",
+  "permissions": [
+    "ui_panels",
+    "regex_scripts",
+    "regex_scripts_unrestricted"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "1.0.0"
+}
