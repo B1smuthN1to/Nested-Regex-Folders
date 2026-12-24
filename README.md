@@ -1,6 +1,6 @@
 # Regex Nested Folders
 
-A Lumiverse Spindle extension that adds toggleable, multi-level nested folder hierarchies to the built-in **Regex Scripts** tab. It is quite the beautiful introduction to a world of convenience and customization.
+A Lumiverse Spindle extension that adds toggleable, multi-level nested folder hierarchies to the built-in **Regex Scripts** tab.
 
 ## Features
 
